@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="29.415646mm"
+   height="18.268814mm"
+   viewBox="0 0 29.415646 18.268814"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#111111"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm" />
+  <defs
+     id="defs1">
+    <rect
+       x="107.69562"
+       y="142.21344"
+       width="357.60468"
+       height="135.30988"
+       id="rect4" />
+    <rect
+       x="107.69562"
+       y="142.21344"
+       width="357.60468"
+       height="135.30988"
+       id="rect4-8" />
+  </defs>
+  <g
+     inkscape:label="Calque 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-70.425394,-90.318197)">
+    <g
+       id="g4"
+       transform="translate(34.704797,33.97417)">
+      <g
+         id="g5"
+         transform="matrix(0.63642572,0,0,0.59527933,15.079546,24.760765)">
+        <text
+           xml:space="preserve"
+           transform="matrix(3.0546916,0,0,2.0508161,-299.83653,-270.89158)"
+           id="text4"
+           style="font-size:24px;line-height:48.0255px;font-family:'Tw Cen MT Condensed';-inkscape-font-specification:'Tw Cen MT Condensed, ';white-space:pre;shape-inside:url(#rect4);opacity:0.85;fill:#696969;fill-rule:evenodd;stroke-width:0.088;stroke-linecap:round;stroke-miterlimit:1;stroke-opacity:0"><tspan
+             x="107.69531"
+             y="172.92494"
+             id="tspan1">M</tspan></text>
+        <text
+           xml:space="preserve"
+           transform="matrix(3.0546916,0,0,2.0508161,-278.78187,-270.96301)"
+           id="text4-1"
+           style="font-size:24px;line-height:48.0255px;font-family:'Tw Cen MT Condensed';-inkscape-font-specification:'Tw Cen MT Condensed, ';white-space:pre;shape-inside:url(#rect4-8);opacity:0.85;fill:#006400;fill-rule:evenodd;stroke-width:0.088;stroke-linecap:round;stroke-miterlimit:1;stroke-opacity:0"><tspan
+             x="107.69531"
+             y="172.92494"
+             id="tspan2">K</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>
